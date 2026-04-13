@@ -1,0 +1,14 @@
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\bin\Debug\net9.0\LAB3.exe
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\bin\Debug\net9.0\LAB3.deps.json
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\bin\Debug\net9.0\LAB3.runtimeconfig.json
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\bin\Debug\net9.0\LAB3.dll
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\bin\Debug\net9.0\LAB3.pdb
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\LAB3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\LAB3.AssemblyInfoInputs.cache
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\LAB3.AssemblyInfo.cs
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\LAB3.csproj.CoreCompileInputs.cache
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\LAB3.dll
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\refint\LAB3.dll
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\LAB3.pdb
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\LAB3.genruntimeconfig.cache
+C:\Homework\Семестр 4\ООП\LAB3\LAB3\obj\Debug\net9.0\ref\LAB3.dll
